@@ -254,12 +254,7 @@ export default function BriefResultsView({
           >
             <Save className="h-3.5 w-3.5" /> Save Changes
           </button>
-          <button
-            onClick={onResetAll}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-charcoal/15 bg-white px-3 py-2 text-xs font-medium text-charcoal hover:bg-paper"
-          >
-            <RotateCcw className="h-3.5 w-3.5" /> Reset to Generated
-          </button>
+          
           <button
             onClick={() => copyText("full", formatFullBriefMarkdown(brief))}
             className="inline-flex items-center gap-1.5 rounded-lg bg-charcoal px-4 py-2 text-xs font-medium text-paper hover:bg-tealbrand"
